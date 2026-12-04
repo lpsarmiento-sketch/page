@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Para Jhuli 💗</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="stars" aria-hidden="true"></div>
+        <main>
+            <section id="home">
+                <div class="heart">💗</div>
+                <small>UN UNIVERSO PARA TI</small>
+                <h1>Hola, mi hermosa Jhuli</h1>
+                <p>Un pequeño rincón del universo hecho especialmente para ti.</p>
+                <div class="menu">
+                    <button data-page="letter"><span>💌</span>Carta para mi novia<small>Un mensaje especial</small></button>
+                    <button data-page="promises"><span>💍</span>Mis 101 promesas<small>Para nosotros</small></button>
+                    <button data-page="reasons"><span>💗</span>101 razones<small>Por qué te amo</small></button>
+                <button data-page="when"><span>💌</span>Abre cuando...<small>Cartitas para cuando las necesites</small></button>
+<button data-page="future"><span>🌙</span>Nuestro futuro<small>Cositas que me gustaría vivir contigo</small></button>
+<button data-page="garden"><span>🌷</span>Jardín virtual<small>Unas florecitas para mi mamosh</small></button>
+<button data-page="universe"><span>🌌</span>Nuestro universo<small>Cada estrellita tiene algo para ti</small></button>
+<button data-page="arrival"><span>✨</span>El día que llegaste a mi vida<small>Para ti, mamosh</small></button>
+<button data-page="call"><span>📞</span>Una llamada sorpresa<small>Para ti, mamosh</small></button>
+<button data-page="diary"><span>📓</span>Mi diario sobre ti<small>Para ti, mamosh</small></button>
+<button data-page="house"><span>🏡</span>Nuestra casita soñada<small>Un sueñito contigo</small></button>
+<button data-page="credits"><span>🎬</span>Créditos de película<small>Para ti, mamosh</small></button>
+                </div>
+                <button class="pill" id="surprise">Una sorpresa para ti ✨</button>
+                <p id="secret" hidden>Entre tantas estrellas, qué bonito coincidir contigo, Jhuli. 💗</p>
+            </section>
+            <section id="letter" hidden>
+                <button class="back">← Regresar al inicio</button>
+                <h1>Una carta para Jhuli</h1>
+                <button id="envelope" aria-expanded="false">💌<small>Toca para abrir</small></button>
+                <article id="message" hidden>
+                    <h2>Para mi Jhuli</h2>
+                    <p>mamosh, hice esto porque quería regalarte algo que llevara un poquito de todo lo que siento por ti. A veces me cuesta encontrar las palabras correctas, pero hoy quiero intentarlo.</p>
+                    <p>Sé que lo nuestro no ha sido fácil. Hemos tenido problemas, días complicados y momentos en los que las circunstancias no nos han permitido disfrutar de lo que sentimos como nos gustaría. Pero pese a todo eso, te sigo escogiendo a ti. No porque todo sea perfecto, sino porque lo que siento por ti va mucho más allá de un día bonito.</p>
+                    <p>Sé que la situación con tus papás no ha sido fácil y que muchas veces las circunstancias nos han complicado las cosas. Pero eso no cambia lo que siento por ti ni las ganas que tengo de construir algo bonito contigo. Espero que algún día podamos disfrutar de lo nuestro con tranquilidad, que las cosas mejoren y que todo este tiempo nos enseñe a querernos con más paciencia y comprensión. Porque, pese a las dificultades, sigo teniendo la ilusión de compartir muchos momentos bonitos a tu lado.</p>
+                    <p>Me encantaría que algún día podamos mirar atrás y recordar estos momentos sabiendo que aprendimos a manejar las dificultades con paciencia y cariño. Que podamos disfrutar de una conversación, de una salida o de cualquier momento sencillo sin tantas preocupaciones.</p>
+                    <p>No puedo cambiar todo lo que pasa a nuestro alrededor, pero sí puedo decidir cómo actuar. Quiero demostrarte con hechos que mis palabras tienen valor, que puedo mejorar y que tu tranquilidad también importa.</p>
+                    <p>Entre tantas personas, qué bonito fue coincidir contigo. Me gusta pensar en todos esos pequeños momentos que hacen especial nuestra historia: las conversaciones, las risas y las ganas de contarnos cualquier tontería.</p>
+                    <p>No sé exactamente qué nos espera mañana, pero hoy sé que me hace ilusión compartir cosas bonitas contigo. Quiero que lo nuestro sea algo que nos haga bien a los dos, sin prisas ni presiones.</p>
+                    <p>Y si alguna vez abres esta página en un día difícil, espero que encuentres aquí un motivo para sonreír. Que recuerdes lo mucho que valoro conocerte y lo especial que eres para mí.</p>
+                    <p>Pese a todos los problemas, te sigo escogiendo, Jhuli. Y espero que podamos seguir eligiéndonos, creciendo juntos y construyendo una historia llena de momentos bonitos, confianza y amor.</p>
+                    <p>Te amo muchísimo, mamosh. ❤️</p>
+                </article>
+            </section>
+            <section id="promises" hidden>
+                <button class="back">← Regresar al inicio</button>
+                <h1>Mis 101 promesas para ti</h1>
+                <p>Pequeñas maneras de cuidar lo nuestro.</p>
+                <div class="items" id="promiseList"></div>
+            </section>
+            <section id="reasons" hidden>
+                <button class="back">← Regresar al inicio</button>
+                <h1>101 razones por las que te amo</h1>
+                <p>Para mi hermosa Jhuli.</p>
+                <div class="items" id="reasonList"></div>
+            </section>
+        <section id="when" class="extra" hidden><button class="back">← Regresar al inicio</button><div class="section-emblem" aria-hidden="true">💌</div><small>UN UNIVERSO PARA TI</small><h1>Abre cuando...</h1><p>Cartitas para cuando las necesites</p><div id="whenGrid" class="extra-grid when-grid"></div><div id="whenNote" class="reveal-note" aria-live="polite" hidden><small>PARA JHULI</small><h2></h2><p></p></div></section>
+<section id="future" class="extra" hidden><button class="back">← Regresar al inicio</button><div class="section-emblem" aria-hidden="true">🌙</div><small>UN UNIVERSO PARA TI</small><h1>Nuestro futuro</h1><p>Cositas que me gustaría vivir contigo</p><div id="futureGrid" class="extra-grid future-grid"></div><div id="futureNote" class="reveal-note" aria-live="polite" hidden><small>PARA JHULI</small><h2></h2><p></p></div></section>
+<section id="garden" class="extra" hidden><button class="back">← Regresar al inicio</button><div class="section-emblem" aria-hidden="true">🌷</div><small>UN UNIVERSO PARA TI</small><h1>Jardín virtual</h1><p>Unas florecitas para mi mamosh</p><div id="gardenGrid" class="extra-grid garden-grid"></div><div id="gardenNote" class="reveal-note" aria-live="polite" hidden><small>PARA JHULI</small><h2></h2><p></p></div></section>
+<section id="universe" class="extra" hidden><button class="back">← Regresar al inicio</button><div class="section-emblem" aria-hidden="true">🌌</div><small>UN UNIVERSO PARA TI</small><h1>Nuestro universo</h1><p>Cada estrellita tiene algo para ti</p><div id="universeGrid" class="extra-grid universe-grid"></div><div id="universeNote" class="reveal-note" aria-live="polite" hidden><small>PARA JHULI</small><h2></h2><p></p></div></section>
+<section id="arrival" hidden><button class="back">← Regresar al inicio</button><div class="section-emblem">✨</div><h1>El día que llegaste a mi vida</h1><div class="arrival-light">✦</div><button class="pill" id="lightUp">Toca la estrellita</button><article class="cinema-note" id="arrivalNote" hidden><p>Mamosh, qué bonito haber coincidido contigo. Me alegra pensar en todas las risitas y conversaciones que hemos compartido. Pese a todo, te sigo escogiendo y quiero que lo nuestro nos haga bien a los dos.</p></article></section><section id="call" hidden><button class="back">← Regresar al inicio</button><div class="section-emblem">📞</div><h1>Una llamada sorpresa</h1><div class="phone"><div class="phone-ring">📞</div><h2>Una llamada para mi Jhuli</h2><p id="callStatus">Tienes un mensajito de voz</p><button class="pill" id="answerCall">Contestar</button> <button class="pill" id="endCall" hidden>Colgar</button><audio id="voice" src="voz.ogg" preload="metadata"></audio></div></section><section id="diary" hidden><button class="back">← Regresar al inicio</button><div class="section-emblem">📓</div><h1>Mi diario sobre ti</h1><div class="diary-pages"><details><summary>Lo que me gusta de ti</summary><p>Tu risita y tus ocurrencias, mamosh. Me encanta poder hablar contigo de cualquier tontería.</p></details><details><summary>Lo que quiero mejorar</summary><p>Sé que tengo mis errores. Quiero aprender a escucharte mejor y demostrarte las cosas con hechos.</p></details><details><summary>Cuando te extraño</summary><p>Me dan ganas de verte y contarte cualquier cosita de mi día. Ojalá podamos compartir más ratitos bonitos.</p></details><details><summary>Lo que deseo</summary><p>Que algún día podamos mirar atrás y estar orgullosos de cómo aprendimos a querernos bonito.</p></details><details><summary>Una cosita más</summary><p>Gracias por ser tú, mi Jhuli. Me hace mucha ilusión seguir compartiendo momentos contigo.</p></details></div></section><section id="credits" hidden><button class="back">← Regresar al inicio</button><div class="section-emblem">🎬</div><h1>Créditos de película</h1><button class="pill" id="playCredits">Reproducir créditos</button><div class="credit-window" id="creditWindow" hidden><div class="credit-roll"><small>UNA HISTORIA BONITA</small><h2>Jhuli y yo</h2><p>Protagonista de esta paginita</p><h2>Mi hermosa Jhuli</h2><p>Por las risitas<br>Por los abrazos<br>Por las conversaciones<br>Por los pequeños detalles</p><h2>Gracias por coincidir conmigo</h2><p>Pese a todo, te sigo escogiendo.</p><h2>Te amo muchotote, mamosh ❤️</h2><small>CONTINUARÁ, SI LOS DOS LO QUEREMOS</small></div></div></section><section id="house" hidden><button class="back">← Regresar al inicio</button><h1>Nuestra casita soñada</h1><p>Una casita que me hace ilusión imaginar contigo, mamosh.</p><div class="house-scene"><div class="house-moon">☾</div><div class="house-roof"><span>♡</span></div><div class="house-rooms" id="houseRooms"></div><div class="house-ground">🌷 🌿 🌼 🌿 🌷</div></div><article class="house-note" id="houseNote" aria-live="polite"><h2>Entra a nuestra casita</h2><p>Toca cualquier rinconcito para ver lo que me gustaría vivir contigo.</p></article><p>Ojalá algún día podamos tener algo así si los dos lo queremos. Por ahora me hace feliz imaginar todas esas cositas contigo. Te amo muchotote, mamosh. ❤️</p></section></main>
+        <footer>
+            <button id="music" class="pill">♫ Reproducir música</button>
+            <small>Ed Sheeran - Photograph</small>
+            <a href="https://open.spotify.com/search/Ed%20Sheeran%20Photograph" target="_blank" rel="noopener">Escuchar en Spotify ↗</a>
+            <span id="status" role="status"></span>
+            <audio id="audio" src="musica.mp3" loop preload="none"></audio>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

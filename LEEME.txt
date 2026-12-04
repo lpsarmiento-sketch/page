@@ -1,0 +1,2 @@
+Abre index.html tras extraer todos los archivos. Las cuatro secciones nuevas funcionan sin internet. Pulsa reproducir para escuchar el audio en bucle. Para GitHub reemplaza los archivos del proyecto y publica solo contenido que tengas permiso de compartir. Los planes y mensajes nuevos son propuestas editables en script.js.
+Nuevas secciones: llegada, llamada con voz.ogg, diario y créditos. La voz pausa la música.
